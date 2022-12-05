@@ -3,4 +3,4 @@
 
 This is the Database structure we came up with for our project.
 
-![Db_Diagram](https://user-images.githubusercontent.com/104972638/205597598-cc0f33c8-234d-4928-8ae1-b9c1c99de385.PNG)
+![Db_Diagram](https://user-images.githubusercontent.com/104972638/205599842-29b0d0e5-2dd9-4978-bd56-f4d9d9feab94.PNG)
