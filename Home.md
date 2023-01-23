@@ -10,3 +10,13 @@ Old db-diagram :
 
 
 
+## Start Project
+
+### Backend
+
+
+
+### Frontend
+
+
+
