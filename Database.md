@@ -6,4 +6,4 @@ This is the Database structure we came up with for our project.
 
 
 We used mySQL for this project, but it should also work with other relational databases.
-> warning: **Keep in mind that you need to install the right packages if you would like to use another database!**
+> ⚠️  **Keep in mind that you need to install the right packages if you would like to use another database!**
