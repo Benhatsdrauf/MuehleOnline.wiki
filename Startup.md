@@ -7,6 +7,8 @@ Navigate to the backend directory:
 cd /Backend
 ```
 
+> :warning: **You need to start 3 seperate console to run all of the backend**: Be very careful here!
+
 Start the Laravel Server:
 ```
 php artisan serve
