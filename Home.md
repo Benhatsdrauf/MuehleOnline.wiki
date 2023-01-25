@@ -1,5 +1,11 @@
 # Welcome to the MuehleOnline wiki!
 
+## Table of contetns
+- [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
+- [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
+- [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
+- [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
+
 ## Game Board
 
 <pre>
