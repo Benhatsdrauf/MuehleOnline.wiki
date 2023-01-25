@@ -7,7 +7,7 @@ Navigate to the backend directory:
 cd /Backend
 ```
 
-> ℹ️ : **You need to start 3 seperate console to run all of the backend!**
+> ℹ️ : **You need to start 3 seperate consoles to run all of the backend!**
 
 Start the Laravel Server:
 ```
