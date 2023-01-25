@@ -23,10 +23,5 @@
 Inspired by [@worenga](https://github.com/worenga) -> [GitHub Repo](https://github.com/worenga/nine-mens-morris-challenge/blob/master/src/game/NineMensMorrisGameConfiguration.js)
 
 
-## Database
-
-This is the Database structure we came up with for our project.
-
-![MuehleDb](https://user-images.githubusercontent.com/104972638/214590636-1e38aa9d-0284-4fa5-b31f-4e24385da013.png)
 
 
