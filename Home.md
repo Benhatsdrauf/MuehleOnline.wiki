@@ -30,29 +30,3 @@ This is the Database structure we came up with for our project.
 ![MuehleDb](https://user-images.githubusercontent.com/104972638/214590636-1e38aa9d-0284-4fa5-b31f-4e24385da013.png)
 
 
-## Start Project
-
-### Backend
-Start the Laravel Server:
-```
-php artisan serve
-```
-
-Start the Websocket Connection:
-```
-php artisan websockets:serve
-```
-
-Start the dev-mode Task Scheduler:
-```
-php artisan schedule:run
-```
-
-### Frontend
-
-Start Svelte Application in dev-mode:
-```
-yarn dev
-```
-
-
