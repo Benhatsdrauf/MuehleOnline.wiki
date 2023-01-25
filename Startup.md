@@ -1,6 +1,12 @@
 ## How to start the project localy
 
 ### Backend
+
+Navigate to the frontend directory:
+```
+cd /MuehleOnline
+```
+
 Start the Laravel Server:
 ```
 php artisan serve
