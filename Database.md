@@ -7,3 +7,5 @@ This is the Database structure we came up with for our project.
 
 **We used mySQL for this project, but it should also work with other relational databases.**
 > ⚠️  **Keep in mind that you need to install the right packages if you would like to use another database!**
+
+[Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
