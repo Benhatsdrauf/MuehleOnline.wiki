@@ -18,6 +18,11 @@ php artisan schedule:run
 
 ### Frontend
 
+Navigate to the frontend directory:
+```
+cd /MuehleOnline
+```
+
 Start Svelte Application in dev-mode:
 ```
 yarn dev
