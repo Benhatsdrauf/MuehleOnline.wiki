@@ -1,4 +1,4 @@
-## Start Project
+## How to start the project localy
 
 ### Backend
 Start the Laravel Server:
