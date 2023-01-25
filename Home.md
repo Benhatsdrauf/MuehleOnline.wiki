@@ -1,6 +1,6 @@
 # Welcome to the MuehleOnline wiki!
 
-This wiki documents our project MuehleOnline.
+This wiki documents our project MuehleOnline.   
 An application where you can play Nine men's morris against a frien in real time!
 
 
