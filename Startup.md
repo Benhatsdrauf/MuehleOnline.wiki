@@ -19,7 +19,7 @@ php artisan websockets:serve
 
 Start the dev-mode Task Scheduler:
 ```
-php artisan schedule:run
+php artisan schedule:work
 ```
 
 ### Frontend
