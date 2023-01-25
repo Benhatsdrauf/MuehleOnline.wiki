@@ -23,4 +23,4 @@ Start Svelte Application in dev-mode:
 yarn dev
 ```
 
-[Home Page](https://link-url-here.org)
+[Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
