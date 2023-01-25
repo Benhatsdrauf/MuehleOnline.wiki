@@ -2,13 +2,9 @@
 
 ### Backend
 
-*test*
-**test**
-***test***
-
-Navigate to the frontend directory:
+Navigate to the backend directory:
 ```
-cd /MuehleOnline
+cd /Backend
 ```
 
 Start the Laravel Server:
