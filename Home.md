@@ -2,8 +2,8 @@
 
 ## Table of contetns
 - [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
-- [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
-- [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
+- [Database](https://github.com/Benhatsdrauf/MuehleOnline/wiki/Database)
+- [Installation](https://github.com/Benhatsdrauf/MuehleOnline/Installation)
 - [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
 
 ## Game Board
