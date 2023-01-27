@@ -9,7 +9,15 @@ You will need following Tools:
 - [node.js](https://nodejs.org/en/) 18.12 or higher
 
 
-## Start the frontend
+## Install the Frontend
 
 
-## Start the backend
+## Install the Backend
+
+# Install php on Windows
+
+First you are going to download the php zip file from [the official php page](https://windows.php.net/download). We recommend downloading the **thread save** version. After unpacking und saving the files to fitting directory, you should register php to the **Windows environment variables** in the path variable. To see if you successfully installed php you can run the **php get version command**:
+```
+php -v
+```
+If this command return a php version, you installation was successful.
