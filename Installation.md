@@ -21,3 +21,13 @@ First you are going to download the php zip file from [the official php page](ht
 php -v
 ```
 If this command return a php version, you installation was successful. For more details please checkout [this GeeksForGeeks dokumentation](https://www.geeksforgeeks.org/how-to-install-php-in-windows-10/).
+
+
+# Install Composer on Windows
+
+First you can download the **Composer installation wizard** from [the official composer page](https://getcomposer.org/download/). Now you can just click through the installer until a selection for php versions comes up, there you should chose your newly installed php version.
+After you are done clicking through the rest of the installer, you can check if your installation was successful by running this command in a newly opened console.
+```
+composer
+```
+If a composer version and some details how to use, show up, your installation was successful. For more details please checkout [this GeeksForGeeks dokumentation](https://www.geeksforgeeks.org/how-to-install-php-composer-on-windows/).
