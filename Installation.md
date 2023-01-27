@@ -20,4 +20,4 @@ First you are going to download the php zip file from [the official php page](ht
 ```
 php -v
 ```
-If this command return a php version, you installation was successful.
+If this command return a php version, you installation was successful. For more details please checkout [this GeeksForGeeks dokumentation](https://www.geeksforgeeks.org/how-to-install-php-in-windows-10/).
