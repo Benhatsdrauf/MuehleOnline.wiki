@@ -9,3 +9,13 @@ This is the Database structure we came up with for our project.
 > ⚠️  **Keep in mind that you need to install the right packages if you would like to use another database!**
 
 [Home Page](https://github.com/Benhatsdrauf/MuehleOnline/wiki)
+
+## Run migration from Backend
+
+To run a migration, the database connection in the **.env** file has to be set and the database has to already exist.
+
+To run the migrations you have to open a console and change directory to the backend. From there you simply run
+```
+php artisan migrate:refresh
+```
+and now all the tables should have been created.
